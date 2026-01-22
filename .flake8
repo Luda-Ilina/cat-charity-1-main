@@ -1,0 +1,27 @@
+[flake8]
+ignore = E501, E265, F811, PT001, DJ05, D100, D105, D104, W504, W292
+max-line-length = 79
+paths = 
+    ./app
+max-complexity = 10
+exclude = 
+   tests
+   alembic/
+   venv309/
+   env/
+
+
+
+# async def invest(
+#         target: Union[Donation, CharityProject],
+#         sources: Union[List[CharityProject], List[Donation]],
+#         session: AsyncSession,
+# ) -> None:
+#     if isinstance(target, Donation):
+#         if not all(isinstance(s, CharityProject) for s in sources):
+#             raise TypeError(
+# 'For Donation target, sources must be CharityProject list')
+#     else:  # target is CharityProject
+#         if not all(isinstance(s, Donation) for s in sources):
+#             raise TypeError(
+# 'For CharityProject target, sources must be Donation list')
